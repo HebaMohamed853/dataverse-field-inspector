@@ -31,4 +31,4 @@ No data is sold, shared or transferred, and none is used for any purpose other t
 
 ## Contact
 
-Questions about this policy: [heba.mohamed@linkdev.com]
+Questions about this policy: [your support email]

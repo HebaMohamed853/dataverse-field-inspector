@@ -2,6 +2,8 @@
 
 A Chrome extension that shows where a Microsoft Dataverse (Dynamics 365) column is used before you change or delete it.
 
+**Install:** [Dataverse Field Inspector on the Chrome Web Store](https://chromewebstore.google.com/detail/dataverse-field-inspector/aibgojjnbidofgmlmpmhhaaoaaghlbmi)
+
 ## Features
 
 - Scans forms, JavaScript, views, charts, workflows, business rules, actions, Power Automate flows, plug-in steps, calculated and rollup columns, reports, email templates, field mappings, alternate keys, commands and solution dependencies.
@@ -26,7 +28,7 @@ The extension runs in your browser and only talks to the Dataverse environment y
 
 ## Support
 
-Report issues in this repository's [Issues](../../issues) tab.
+Report issues in this repository's [Issues](https://github.com/HebaMohamed853/dataverse-field-inspector/issues) tab, or email heba.mohamed@linkdev.com.
 
 ---
 
